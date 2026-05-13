@@ -1,6 +1,6 @@
 import { Events, Message } from "discord.js";
 import { BotEvent } from '@/types/events';
-import { ttsChannels } from "../store";
+import { ConfigService } from "@/services/configService";
 import { ensureVoiceConnection } from '@/utils/ensureVoiceConnection';
 import { ensureAudioPlayer } from '@/utils/ensureAudioPlayer';
 import { createTtsStream } from '@/services/createTtsStream';
@@ -12,7 +12,8 @@ export const messageCreateEvent: BotEvent<Events.MessageCreate> = {
         if (msg.author.bot || !msg.guildId) return;
 
         // 🔥 핵심: 파일 대신 메모리 오브젝트(ttsChannels)에서 채널 확인!
-        const targetChannelId = ttsChannels[msg.guildId];
+        // const targetChannelId = ttsChannels[msg.guildId];
+        const targetChannelId = ConfigService.getTtsChannel(msg.guildId);
 
         // 등록된 채널이 아니면 조용히 넘어간다몬
         if (targetChannelId !== msg.channelId) return;

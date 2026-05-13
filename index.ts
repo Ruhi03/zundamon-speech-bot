@@ -1,11 +1,12 @@
 import dotenv from "dotenv";
-import path from 'node:path';
 import { Client, Collection, GatewayIntentBits } from 'discord.js';
+import { initDatabase } from './src/data/database';
 import { commands } from './src/commands/index';
-import { events } from './src/events/index'; 
+import { events } from './src/events/index';
 
 // .env 파일 로드
-dotenv.config({ path: path.join(__dirname, "..", ".env") });
+dotenv.config();
+initDatabase();
 
 // 디스코드 클라이언트 생성
 const client = new Client({

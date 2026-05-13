@@ -1,1 +1,4 @@
 node_modules/
+src/data/settings.db
+src/data/settings.db-journal
+src/data/settings.db-wal

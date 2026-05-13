@@ -1,5 +1,5 @@
 import { SlashCommand } from "@/types/slashCommand";
-import { ttsChannels } from "@/store";
+import { ConfigService } from "@/services/configService";
 
 export const setChannelCommand: SlashCommand = {
     name: "채널_설정",
@@ -16,8 +16,7 @@ export const setChannelCommand: SlashCommand = {
             return;
         }
 
-        // 🔥 핵심: 파일 대신 메모리 오브젝트에 바로 저장!
-        ttsChannels[guildId] = channelId;
+        ConfigService.setTtsChannel(guildId, channelId);
 
         console.info(`[설정] 서버(${guildId})의 TTS 채널이 ${channelId}로 설정되었다몬!`);
 
