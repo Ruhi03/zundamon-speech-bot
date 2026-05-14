@@ -1,4 +1,4 @@
-import { SlashCommand } from "@/types/slashCommand";
+import { SlashCommand } from "@/types/slashCommand.js";
 
 export const serverCommand: SlashCommand = {
 	name: 'server',

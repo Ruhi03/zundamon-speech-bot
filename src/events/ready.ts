@@ -1,6 +1,6 @@
 import { Events } from 'discord.js';
-import { commands } from '@/commands/index';
-import { BotEvent } from '@/types/events';
+import { commands } from '@/commands/index.js';
+import { BotEvent } from '@/types/events.js';
 
 export const ready: BotEvent<Events.ClientReady> = {
 	name: Events.ClientReady,

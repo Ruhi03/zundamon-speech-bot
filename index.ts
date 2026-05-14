@@ -1,8 +1,8 @@
 import dotenv from "dotenv";
 import { Client, Collection, GatewayIntentBits } from 'discord.js';
-import { initDatabase } from './src/data/database';
-import { commands } from './src/commands/index';
-import { events } from './src/events/index';
+import { initDatabase } from './src/data/database.js';
+import { commands } from './src/commands/index.js';
+import { events } from './src/events/index.js';
 
 // .env 파일 로드
 dotenv.config();

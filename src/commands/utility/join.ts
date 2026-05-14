@@ -1,4 +1,4 @@
-import { SlashCommand } from "@/types/slashCommand";
+import { SlashCommand } from "@/types/slashCommand.js";
 import { joinVoiceChannel, VoiceConnectionStatus } from '@discordjs/voice';
 import { GuildMember } from 'discord.js';
 

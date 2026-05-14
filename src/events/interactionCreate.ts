@@ -1,5 +1,5 @@
 import { Events, MessageFlags } from 'discord.js';
-import { BotEvent } from '@/types/events'; // 🌟 경로에 맞게 잘 불러와줘
+import { BotEvent } from '@/types/events.js'; // 🌟 경로에 맞게 잘 불러와줘
 
 export const interactionCreate: BotEvent<Events.InteractionCreate> = {
 	name: Events.InteractionCreate,

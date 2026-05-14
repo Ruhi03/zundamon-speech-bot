@@ -1,5 +1,5 @@
-import { SlashCommand } from "@/types/slashCommand";
-import { ConfigService } from "@/services/configService";
+import { SlashCommand } from "@/types/slashCommand.js";
+import { ConfigService } from "@/services/configService.js";
 
 export const setChannelCommand: SlashCommand = {
     name: "채널_설정",

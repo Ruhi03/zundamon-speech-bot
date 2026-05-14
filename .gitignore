@@ -1,4 +1,5 @@
 node_modules/
+src/data/dictionary.json
 src/data/settings.db
 src/data/settings.db-journal
 src/data/settings.db-wal

@@ -1,4 +1,4 @@
-import { db } from '@/data/database';
+import { db } from '@/data/database.js';
 
 export const ConfigService = {
     setTtsChannel: (guildId: string, channelId: string) => {

@@ -1,5 +1,5 @@
 import { GuildMember } from "discord.js"; // 🌟 이거 맨 위에 꼭 추가해 줘のだ!
-import { SlashCommand } from "@/types/slashCommand";
+import { SlashCommand } from "@/types/slashCommand.js";
 
 export const userCommand: SlashCommand = {
 	name: 'user', // 🌟 uesr 로 오타 난 거 수정했어のだ!

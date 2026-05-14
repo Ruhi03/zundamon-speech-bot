@@ -1,6 +1,6 @@
-import { ready } from './ready';
-import { interactionCreate } from './interactionCreate';
-import { messageCreateEvent } from './messageCreate';
+import { ready } from './ready.js';
+import { interactionCreate } from './interactionCreate.js';
+import { messageCreateEvent } from './messageCreate.js';
 
 export const events = [
     ready,

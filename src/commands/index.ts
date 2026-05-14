@@ -1,8 +1,8 @@
-import { joinCommand } from './utility/join';
-import { pingCommand } from './test/ping';
-import { serverCommand } from './test/server';
-import { userCommand } from './test/user';
-import { setChannelCommand } from './utility/setChannel';
+import { joinCommand } from './utility/join.js';
+import { pingCommand } from './test/ping.js';
+import { serverCommand } from './test/server.js';
+import { userCommand } from './test/user.js';
+import { setChannelCommand } from './utility/setChannel.js';
 
 export const commands = [
     pingCommand,
